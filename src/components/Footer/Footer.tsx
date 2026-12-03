@@ -18,7 +18,7 @@ const unidades: Unidade[] = [
     endereco: 'Rod, BR-116, 15138 - Fanny, 81690-200',
     telefone: '(41) 3569-3191',
     telHref: 'tel:+554135693191',
-    horarios: ['Segunda-Sexta: 08:00 - 18:00'],
+    horarios: ['Segunda-Sexta: 08:00 - 17:44'],
     mapQuery: 'Rod, BR-116, 15138 - Fanny, Curitiba - PR, 81690-200',
   },
   {
@@ -26,7 +26,7 @@ const unidades: Unidade[] = [
     endereco: 'R. Antônio Betinardi, 611 - Guaraituba, 83407-425',
     telefone: '(41) 3606-5101',
     telHref: 'tel:+554136065101',
-    horarios: ['Segunda-Sexta: 08:00 - 18:00', 'Sábado: 08:00 - 12:00'],
+    horarios: ['Segunda-Sexta: 08:00 - 17:44'],
     mapQuery: 'R. Antônio Betinardi, 611 - Guaraituba, Colombo - PR, 83407-425',
   },
   {
@@ -34,7 +34,7 @@ const unidades: Unidade[] = [
     endereco: 'Av. Pres. Kennedy, 3295 - Contorno, 84052-465',
     telefone: '(42) 3227-1903',
     telHref: 'tel:+5542999320319',
-    horarios: ['Segunda-Sexta: 08:00 - 18:00'],
+    horarios: ['Segunda-Sexta: 08:00 - 17:44'],
     mapQuery: 'Av. Pres. Kennedy, 3295 - Contorno, Ponta Grossa - PR, 84052-465',
   },
 ];
