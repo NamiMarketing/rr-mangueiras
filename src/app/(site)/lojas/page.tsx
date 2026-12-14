@@ -20,7 +20,10 @@ export default function Contato() {
                     <Link href="mailto:vendas.curitiba@rrmangueiras.com.br">
                         <h5>vendas.curitiba@rrmangueiras.com.br</h5>
                     </Link>
-                    <h5>Segunda - Sexta: 08:00 - 17:44</h5>
+                    <h5 className={styles.horario}>
+                        <span>Segunda - Sexta:</span>
+                        <span>08:00 - 17:44</span>
+                    </h5>
                     <div className={styles.icons}>
                         <Link href="https://maps.app.goo.gl/TaNhLqkLpfQFHYZV6" target="_blank">
                             <Image src={address} alt="Endereço" />
@@ -57,7 +60,11 @@ export default function Contato() {
                     <Link href="mailto:vendas.colombo@rrmangueiras.com.br">
                         <h5>vendas.colombo@rrmangueiras.com.br</h5>
                     </Link>
-                    <h5>Segunda-Sexta: 08:00 - 17:44</h5>
+                    <h5 className={styles.horario}>
+                        <span>Segunda-Sexta:</span>
+                        <span>08:00 - 11:50</span>
+                        <span>13:10 - 17:44</span>
+                    </h5>
                     <div className={styles.icons}>
                         <Link href="https://maps.app.goo.gl/rWtE35kC6qXUky4z6" target="_blank">
                             <Image src={address} alt="Endereço" />
@@ -95,7 +102,10 @@ export default function Contato() {
                     <Link href="mailto:vendas.pontagrossa@rrmangueiras.com.br">
                         <h5>vendas.pontagrossa@rrmangueiras.com.br</h5>
                     </Link>
-                    <h5>Segunda-Sexta: 08:00 - 17:44 </h5>
+                    <h5 className={styles.horario}>
+                        <span>Segunda-Sexta:</span>
+                        <span>08:00 - 17:44</span>
+                    </h5>
                     <div className={styles.icons}>
                         <Link href="https://maps.app.goo.gl/qTeYcuagnENrkwyr8" target="_blank">
                             <Image src={address} alt="Endereço" />

@@ -51,6 +51,17 @@
   margin-bottom: 0;
 }
 
+/* Dias à esquerda, faixas de horário empilhadas e alinhadas à direita */
+.horario {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  column-gap: 0.5em;
+}
+
+.horario span:not(:first-child) {
+  grid-column: 2;
+}
+
 .locationMap {
   margin-top: auto;
   width: 100%;

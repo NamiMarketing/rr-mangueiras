@@ -45,6 +45,15 @@
     font-weight: 500;
     line-height: 2.6rem;
 }
+/* Dias à esquerda, faixas de horário empilhadas e alinhadas à direita */
+.text .horario{
+    display: grid;
+    grid-template-columns: max-content max-content;
+    column-gap: 0.5em;
+}
+.horario span:not(:first-child){
+    grid-column: 2;
+}
 .icons{
     display: flex;
     gap: 1rem;
